@@ -4,15 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Develop DS</title>
-  <meta name="description" content="Official site for Develop DS apps on Google Play." />
+  <meta name="description" content="Develop DS makes public transport apps for Belgrade, Novi Sad, Niš and Subotica, and the Kasboek money tracker." />
   <style>
     :root {
       --bg: #f6f8fb;
       --card: #ffffff;
       --text: #1b1f24;
       --muted: #5b6573;
-      --accent: #0b57d0;
       --border: #d9e0ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111315;
+        --card: #1c1f23;
+        --text: #eef1f4;
+        --muted: #9aa4b1;
+        --border: #2e343b;
+      }
     }
     * { box-sizing: border-box; }
     body {
@@ -33,22 +41,31 @@
       padding: 24px;
     }
     h1 { margin: 0 0 10px; font-size: 32px; }
+    h2 { margin: 24px 0 4px; font-size: 15px; color: var(--muted); font-weight: 600; }
     p { margin: 0 0 16px; color: var(--muted); line-height: 1.5; }
-    .links a {
+    ul { list-style: none; margin: 0; padding: 0; }
+    li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    li:last-child { border-bottom: none; }
+    .name { font-weight: 600; }
+    .stores a {
       display: inline-block;
-      margin: 8px 10px 0 0;
-      padding: 10px 14px;
+      margin-left: 6px;
+      padding: 6px 12px;
       border: 1px solid var(--border);
       border-radius: 10px;
       text-decoration: none;
       color: var(--text);
-      background: #fff;
+      font-size: 14px;
     }
-    .links a.primary {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
+    .stores a:first-child { margin-left: 0; }
     footer {
       margin-top: 18px;
       font-size: 13px;
@@ -60,14 +77,51 @@
   <main class="wrap">
     <section class="card">
       <h1>Develop DS</h1>
-      <p>Official homepage for Develop DS mobile apps.</p>
+      <p>Small, independent apps for iPhone and Android.</p>
 
-      <div class="links">
-        <a class="primary" href="https://play.google.com/store/apps/developer?id=Develop+DS" target="_blank" rel="noopener noreferrer">
-          View apps on Google Play
-        </a>
-        <a href="/app-ads.txt">app-ads.txt</a>
-      </div>
+      <h2>Public transport</h2>
+      <p>Timetables, routes and stops on the map, offline.</p>
+      <ul>
+        <li>
+          <span class="name">Public Transport Belgrade</span>
+          <span class="stores">
+            <a href="https://apps.apple.com/app/id1590874141">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.gradskiprevozbeograd">Google Play</a>
+          </span>
+        </li>
+        <li>
+          <span class="name">Public Transport Novi Sad</span>
+          <span class="stores">
+            <a href="https://apps.apple.com/app/id1589673582">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.gradskiprevoznovisad">Google Play</a>
+          </span>
+        </li>
+        <li>
+          <span class="name">Public Transport Niš</span>
+          <span class="stores">
+            <a href="https://apps.apple.com/app/id6444683530">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.gradskiprevoznis">Google Play</a>
+          </span>
+        </li>
+        <li>
+          <span class="name">Public Transport Subotica</span>
+          <span class="stores">
+            <a href="https://apps.apple.com/app/id6444587840">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.gradskiprevozsubotica">Google Play</a>
+          </span>
+        </li>
+      </ul>
+
+      <h2>Money</h2>
+      <ul>
+        <li>
+          <span class="name">Kasboek</span>
+          <span class="stores">
+            <a href="https://apps.apple.com/app/id6461769953">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.financialtracker">Google Play</a>
+          </span>
+        </li>
+      </ul>
 
       <footer>
         Contact: info.developds@gmail.com
